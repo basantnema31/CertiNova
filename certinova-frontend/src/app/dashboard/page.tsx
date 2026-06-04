@@ -433,7 +433,7 @@ export default function DashboardPage() {
                   transition={{ delay: 0.2 }}
                 >
                   <PremiumCard
-                    title="Recipients"
+                    title="Recipients" aria-label="Recipients"
                     value="2,847"
                     icon={<Users className="h-6 w-6" />}
                     iconBgColor="bg-green-100"
@@ -450,7 +450,7 @@ export default function DashboardPage() {
                   transition={{ delay: 0.3 }}
                 >
                   <PremiumCard
-                    title="Success Rate"
+                    title="Success Rate" aria-label="Success Rate"
                     value="98.5%"
                     icon={<Zap className="h-6 w-6" />}
                     iconBgColor="bg-yellow-100"
@@ -467,7 +467,7 @@ export default function DashboardPage() {
                   transition={{ delay: 0.4 }}
                 >
                   <PremiumCard
-                    title="Active Events"
+                    title="Active Events" aria-label="Active Events"
                     value="12"
                     icon={<Calendar className="h-6 w-6" />}
                     iconBgColor="bg-purple-100"
@@ -500,6 +500,7 @@ export default function DashboardPage() {
                         : 'text-gray-500 hover:text-gray-900 hover:bg-gray-50'
                     }`}
                     title="Table View"
+                    aria-label="Table View"
                   >
                     <TableOfContents className="h-4 w-4" />
                   </button>
@@ -511,6 +512,7 @@ export default function DashboardPage() {
                         : 'text-gray-500 hover:text-gray-900 hover:bg-gray-50'
                     }`}
                     title="Grid View"
+                    aria-label="Grid View"
                   >
                     <LayoutGrid className="h-4 w-4" />
                   </button>
@@ -600,7 +602,7 @@ export default function DashboardPage() {
                               variant="outline"
                               size="sm"
                               className="text-green-600 border-green-200 hover:bg-green-50"
-                              title="Download Sample"
+                              title="Download Sample" aria-label="Download Sample"
                             >
                               <Download className="h-4 w-4" />
                             </Button>
@@ -610,7 +612,7 @@ export default function DashboardPage() {
                             variant="outline"
                             size="sm"
                             className="text-red-600 border-red-200 hover:bg-red-50"
-                            title="Delete"
+                            title="Delete" aria-label="Delete"
                           >
                             <Trash2 className="h-4 w-4" />
                           </Button>
@@ -667,7 +669,7 @@ export default function DashboardPage() {
                                   variant="ghost"
                                   size="icon"
                                   className="h-8 w-8 text-gray-600 hover:text-blue-600 hover:bg-blue-50"
-                                  title="Edit Template"
+                                  title="Edit Template" aria-label="Edit Template"
                                 >
                                   <FileText className="h-4 w-4" />
                                 </Button>
@@ -681,6 +683,7 @@ export default function DashboardPage() {
                                     size="icon"
                                     className="h-8 w-8 text-gray-600 hover:text-green-600 hover:bg-green-50"
                                     title="Download Sample"
+                                    aria-label="Download Sample"
                                   >
                                     <Download className="h-4 w-4" />
                                   </Button>
@@ -693,7 +696,7 @@ export default function DashboardPage() {
                                   variant="ghost"
                                   size="icon"
                                   className="h-8 w-8 text-gray-600 hover:text-red-600 hover:bg-red-50"
-                                  title="Delete Event"
+                                  title="Delete Event" aria-label="Delete Event"
                                 >
                                   <Trash2 className="h-4 w-4" />
                                 </Button>

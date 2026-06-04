@@ -1323,7 +1323,7 @@ export function SendCertificatesModal({ open, onClose, certificates }: SendCerti
           open={showPasswordDialog}
           onClose={() => setShowPasswordDialog(false)}
           onConfirm={handlePasswordConfirm}
-          title="Enter the login password to store the data securely"
+          title="Enter the login password to store the data securely" aria-label="Enter the login password to store the data securely"
           description="Your certificate data will be encrypted using SHA-256 before storing in the database for maximum security."
           isLoading={isStoringData}
         />

@@ -574,7 +574,7 @@ export default function CertificatesPage() {
           open={showPasswordDialog}
           onClose={() => setShowPasswordDialog(false)}
           onConfirm={handlePasswordConfirm}
-          title="Enter password to decrypt certificate data"
+          title="Enter password to decrypt certificate data" aria-label="Enter password to decrypt certificate data"
           description="Enter your login password to decrypt and view detailed certificate information including recipient data."
           isLoading={isDecrypting}
         />

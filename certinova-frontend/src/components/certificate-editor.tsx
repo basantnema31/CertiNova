@@ -574,7 +574,7 @@ export function CertificateEditor({
                         updateFieldStyle(selectedFieldForToolbar, 'color', e.target.value)
                       }
                       className="w-8 h-8 rounded border border-gray-300 cursor-pointer bg-transparent"
-                      title="Text Color"
+                      title="Text Color" aria-label="Text Color"
                     />
                   </div>
                 </div>
